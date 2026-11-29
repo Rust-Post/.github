@@ -6,8 +6,7 @@
   <strong>A free, open-source mail suite: mail server, webmail, calendars, contacts and admin console in one Rust binary.</strong><br>
   <a href="https://www.rustpost.org">Website</a> ·
   <a href="https://www.rustpost.org/en/docs/">Documentation</a> ·
-  <a href="https://www.rustpost.org/es/">Español</a> ·
-  <a href="https://www.rustpost.org/ar/">العربية</a>
+  <a href="https://www.rustpost.org/es/">Español</a>
 </p>
 
 ---
@@ -26,7 +25,7 @@ RustPost is a complete mail system for organisations that want to run their own:
 ## What it does
 
 - **Mail server**: SMTP with SPF, DKIM, DMARC, DNSBL and antispam scoring; submission on 465/587; IMAP with IDLE; DANE and DNSSEC validation for outbound mail.
-- **Webmail**: Outlook-style layout, conversations, keyboard shortcuts, light and dark themes, English, Spanish and Arabic (right to left).
+- **Webmail**: Outlook-style layout, conversations, keyboard shortcuts, light and dark themes, English and Spanish.
 - **Calendars**: CalDAV for Apple Calendar, Thunderbird and DAVx5, sharing, free/busy and invitations by email.
 - **Contacts**: CardDAV, shared address books, groups, a global address list and recipient suggestions.
 - **Filters**: Sieve with ManageSieve, a visual rules editor and out-of-office replies.
