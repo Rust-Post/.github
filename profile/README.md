@@ -24,7 +24,7 @@ RustPost is a complete mail system for organisations that want to run their own:
 
 ## What it does
 
-- **Mail server**: SMTP with SPF, DKIM, DMARC, DNSBL and antispam scoring; submission on 465/587; IMAP with IDLE; DANE and DNSSEC validation for outbound mail.
+- **Mail server**: SMTP with SPF, DKIM, DMARC, DNSBL and antispam scoring; submission on 465/587; IMAP4rev2 and IMAP4rev1 with IDLE, CONDSTORE and QRESYNC; DANE and MTA-STS for outbound mail, with DNSSEC validated in the server.
 - **Webmail**: Outlook-style layout, conversations, keyboard shortcuts, light and dark themes, English and Spanish.
 - **Calendars**: CalDAV for Apple Calendar, Thunderbird and DAVx5, sharing, free/busy and invitations by email.
 - **Contacts**: CardDAV, shared address books, groups, a global address list and recipient suggestions.
