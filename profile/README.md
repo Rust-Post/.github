@@ -15,7 +15,7 @@ RustPost is a complete mail system for organisations that want to run their own:
 
 **No open core.** Everything is AGPL-3.0-or-later: no paid edition, no licence keys, no user limits.
 
-> RustPost is in early development. Try it and tell us what you find, but do not trust it with real mail yet.
+> RustPost works, but it still needs testing and may have bugs. Keep backups and tell us what you find.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/webmail-inbox-dark-en-720.png">
@@ -31,6 +31,7 @@ RustPost is a complete mail system for organisations that want to run their own:
 - **Filters**: Sieve with ManageSieve, a visual rules editor and out-of-office replies.
 - **Encryption**: OpenPGP and S/MIME in the browser, end to end; keys published with WKD.
 - **Admin console**: domains, users, a DNS check with DKIM rotation, antispam and blocklists, a tracking center and logs.
+- **Certificates**: built-in ACME (Let's Encrypt), renewed without a restart.
 - **Setup**: Docker images, Autodiscover and autoconfig for mail clients, one PostgreSQL database.
 
 <picture>
